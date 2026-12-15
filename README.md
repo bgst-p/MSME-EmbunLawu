@@ -2,7 +2,7 @@
 
 A business profile landing page for **UMKM Depot Air Embun Lawu Solo** (an MSME refillable drinking water station), designed to expand digital marketing reach, showcase products and refill services, and make it easy for customers to connect directly with the store.
 
-🌐 **Live Demo:** [embunlawu.netlify.app](https://embunlawu.netlify.app)
+**Live Demo:** [embunlawu.netlify.app](https://embunlawu.netlify.app)
 
 ---
 
