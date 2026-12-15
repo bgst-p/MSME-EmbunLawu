@@ -70,7 +70,3 @@ This project is a static frontend application and **does not require any `.env` 
 ## Project Context & Publication
 
 This website was developed as part of an undergraduate internship (*Kerja Praktek*) project focused on digitalizing MSME promotional media, and was published in a community service journal article titled *"Digitalisasi Media Promosi UMKM Depot Air Embun Lawu melalui Pengembangan Website dan Video Profil"* (Digitalization of Promotional Media for MSME Depot Air Embun Lawu through Website and Profile Video Development).
-
----
-
-**Developed by:** Bagas Satria Pambudi
